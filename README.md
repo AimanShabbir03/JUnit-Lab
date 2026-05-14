@@ -44,7 +44,7 @@ JUnitLab/
 └── pom.xml
 # How to Run the Project
 Clone the repository:
-git clone YOUR_GITHUB_REPOSITORY_LINK
+git clone https://github.com/AimanShabbir03/JUnit-Lab.git
 Open the project in IntelliJ IDEA or Eclipse.
 Make sure Maven dependencies are installed.
 Run the test classes or test suite using JUnit.
